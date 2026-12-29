@@ -6,5 +6,6 @@ export const onRequestGet: PagesFunction = ({ request }) =>
       "content-type": "text/plain; charset=utf-8",
       "cache-control": "no-store",
       "access-control-allow-origin": "*",
+      "x-content-type-options": "nosniff",
     },
   });
